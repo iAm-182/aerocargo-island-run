@@ -1,11 +1,17 @@
 # AEROCARGO: Island Run
 
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/iAm-182/aerocargo-island-run/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/iAm-182/aerocargo-island-run/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+
 A 3D bush-plane flight game across the Merpati archipelago. Fly the Merpati
 through glowing rings, hop between island airstrips, and haul cargo — on one
 tank of fuel. Bank to turn, mind your speed, and bring her home in one piece.
 
 Built for the make.fun **best flight game** bounty
-(`best-flight-game-20261126-0057`). Static files only: no build step, no
+(`best-flight-game-20261126-0057`) — see the
+[bounty page](https://make.fun/bounty/best-flight-game-20261126-0057).
+Static files only: no build step, no
 network requests — open `game/index.html` in a desktop browser and fly.
 
 ## Missions
